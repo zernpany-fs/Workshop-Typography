@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Athiti:wght@200;300;400;500;600;700&display=swap");
+
+nav a {
+  display: inline-block;
+  border: 1px solid #cdd5e1;
+  background-color: #cdd5e1;
+  text-decoration: none;
+  padding: 4px;
+  border-radius: 8px;
+  margin-left: 20px;
+  font-weight: 12px;
+  margin-top: 20px;
+}
+
+nav a:hover {
+  background-color: tomato;
+}
